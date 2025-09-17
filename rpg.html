@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background: linear-gradient(rgb(247, 240, 240));
+            display: flex;
+            align-items: center;
+            text-align: left;
+            justify-content: center;
+            /* overflow: hidden; */
+            
+        }
+        table{
+            border-collapse: collapse;
+            border-spacing: 0;
+            text-align: center;
+        }
+--*        th,td{
+
+            border: none;
+            margin: 0;
+            text-align: center;
+          
+        }
+        td,th{
+            padding: 0;
+          margin: 0;
+          
+        }
+        
+        th{
+           font-size: medium; 
+            background-color: rgb(220, 221, 220);
+             /* border-collapse: collapse; */
+            border-color: rgb(36, 34, 34);
+           /* align-items: start; */
+            /* border-spacing: 100px; */
+            word-spacing: 20px;
+            margin: 0;
+        }
+        
+            
+        
+            
+        .status{
+         padding: 5px 11px;
+         border-radius: 20px;   
+         font-size: 12px;
+         font-weight: bold;
+         display: inline-block;
+         align-items: center;
+         display: flex;
+         gap: 9px;
+         text-align: left;
+        }
+        .status::before{
+            content: "";
+            display: inline-block;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            text-align: left;
+
+        }
+        .blue::before{background-color: rgb(102, 102, 248);}
+        .red::before{background-color: rgb(160, 90, 90);}
+        .mad::before{background-color: rgb(173, 121, 240);}
+        .fish::before{background-color: rgb(152, 204, 30);}
+        .pink::before{background-color: pink;}
+td{
+    padding-top: 1px;
+    font-size: 12px;
+    text-align: left;
+    margin: 13px;
+    
+}
+.sos{
+    background-color: rgb(67, 245, 126);
+    border: 0;
+    border-radius: 10%;
+}
+.lol{
+    background-color: gray;
+}
+.you{
+    background-color: rgb(175, 212, 9);
+    border: 0;
+}
+.me{
+    background-color: blueviolet;
+    border: 0;
+}
+    </style>
+</head>
+<body>
+    <table>
+        <tr>
+            <th>PROJECT NAME</th>
+            <th>PROJECT TYPE</th>
+            <th>TEAM </th>
+            <th>ESTIMATE DATE</th>
+            <th>STATUS</th>
+        </tr>
+    
+        <tr>
+            <td><h3><span class="status blue">Integrate Tag Manager</span></h3></td>
+                <td>Technical</td>
+                <td>6666</td>
+                <td>Feb 15-Mar 20</td>
+                <td><button class="sos">IN PROGRESS</button></td>
+            </tr>
+            <tr class="lol">
+                <td><h4><span class="status red">Launch Purpose Style</span></h4></td>
+                <td>Marketing</td>
+                <td>7777</td>
+                <td>Feb 15-Mar 20</td>
+                <td><button class="you">PAID</button></td>
+            </tr>
+            <tr>
+                <td><h4><span class="status mad">Onboarding Process</span></h4></td>
+                <td>Human Resources</td>
+                <td>6666</td>
+                <td>Feb 15-Mar 20</td>
+                <td><button class="me">PAID</button></td>
+            </tr>
+            <tr class="lol">
+                <td><h4><span class="status blue">Integrate Tag Manager</span></h4></td>
+                <td>Technical</td>
+                <td>6666</td>
+                <td>Feb 15-Mar 20</td>
+                <td><button class="you">PAID</button></td>
+            </tr>
+            <tr>
+                <td><h4><span class="status fish">Presentation for Design Partner</span></h4></td>
+                <td>Sales</td>
+                <td>6666</td>
+                <td>Feb 15-Mar 20</td>
+                <td><button class="me">PAID</button></td>
+            </tr>
+            <tr class="lol">
+                <td><h4><span class="status blue">Integrate Tag Manager</span></h4></td>
+                <td>Technical</td>
+                <td>6666</td>
+                <td>Feb 15-Mar 20</td>
+                <td><button class="you">PAID</button></td>
+            </tr>
+            <tr>
+                <td><h4><span class="status red">Launch Purpose Style</span></h4></td>
+                <td>Marketing</td>
+                <td>uyu7uu</td>
+                <td>Feb 15-Mar 20</td>
+                <td><button class="me">PAID</button></td>
+            </tr>
+            <tr class="lol">
+                <td><h4><span class="status red">Onboarding Process</span></h4></td>
+                <td>Human Resources</td>
+                <td>oii998</td>
+                <td>Feb 15-Mar 20</td>
+                <td><button class="you">PAID</button></td>
+            </tr>
+            <tr>
+                <td><h4><span class="status fish">Landing Page Redesign</span></h4></td>
+                <td>UI/UX Design</td>
+                <td>7777</td>
+                <td>Feb 15-Mar 20</td>
+                <td><button class="me">PAID</button></td>
+            </tr>
+            <tr class="lol">
+                <td><h4><span class="status pink">Convert Figma to HTML</span></h4></td>
+                <td>Front End</td>
+                <td>77777</td>
+                <td>Feb 15-Mar 20</td>
+                <td><button class="you">PAID</button></td>
+            </tr>
+    </table>
+</body>
+</html>
